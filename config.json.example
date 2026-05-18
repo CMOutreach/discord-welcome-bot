@@ -1,0 +1,14 @@
+{
+    "token": "YOUR_BOT_TOKEN_HERE",
+    "prefix": "!",
+    "welcome_channel_id": 123456789012345678,
+    "welcome_message": "Welcome {user} to our community! Check out the rules channel and say hi in #general.",
+    "auto_role_id": null,
+    "reaction_roles": {
+        "REPLACE_WITH_MESSAGE_ID": {
+            "🎨": 123456789012345678,
+            "💻": 234567890123456789,
+            "🎮": 345678901234567890
+        }
+    }
+}
